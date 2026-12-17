@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>新人記事本</title>
+<meta name="claude:search" content="新人報到用的手機記事本頁面，整理公司規定、系統登入入口、官網連結與公司基本資料。白底深青色，分段卡片清單，可直接點開連結。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1416);--ink:light-dark(#14161a,#e6eceb);--ac:light-dark(#0b5d63,#5fc3c9);--ln:light-dark(#dde3e3,#24323a);--mut:light-dark(#5b6466,#9aa8aa)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--ac);color:#fff;padding:28px 16px 22px}
+header h1{margin:0;font-size:34px;line-height:1.1}
+header p{margin:6px 0 0;opacity:.85;font-size:14px}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--ln);display:flex;gap:6px;overflow-x:auto;padding:8px 12px;z-index:1}
+nav a{flex:none;padding:8px 12px;border-radius:20px;border:1px solid var(--ln);color:var(--ink);text-decoration:none;font-size:14px}
+main{max-width:760px;margin:0 auto;padding:8px 16px 40px}
+h2{font-size:22px;color:var(--ac);margin:28px 0 8px;scroll-margin-top:60px}
+ul{list-style:none;margin:0;padding:0}
+li{padding:10px 0;border-bottom:1px solid var(--ln)}
+.k{font-weight:700}.m{color:var(--mut);font-size:13px}
+.lk a{display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:44px;color:var(--ink);text-decoration:none}
+.lk a span:last-child{color:var(--ac);font-size:14px;flex:none}
+.card{border:1px solid var(--ln);border-radius:10px;padding:12px 14px;margin:10px 0}
+.card div{overflow-wrap:anywhere}
+</style></head><body>
+<header><h1>新人記事本</h1><p>整理自新人教育群組（2026/12/14–12/17）</p></header>
+<nav><a href="#rules">規定</a><a href="#sys">系統</a><a href="#web">官網</a><a href="#co">公司資料</a><a href="#etc">其他</a></nav>
+<main>
+<h2 id="rules">規定與流程</h2>
+<ul>
+<li>上下班打卡、請假用 <span class="k">EIP</span>。</li>
+<li>每天下班前在群組回報當日工作（已完成／未完成）。</li>
+<li>事情做完在 LINE 告知；公司信箱要設簽名檔。</li>
+</ul>
+
+<h2 id="sys">系統入口</h2>
+<ul class="lk" id="sysl"></ul>
+<p class="m">商城後台：商城代號 011544，帳密自設（含密碼，未抄錄）。左上角可搜尋功能，如「電子報」。</p>
+
+<h2 id="web">官網與會員</h2>
+<ul class="lk" id="webl"></ul>
+<p class="m">aiboneage.com 加入會員可看所有 PPT；shop123 加入後再點一次即可看到。</p>
+
+<h2 id="co">公司資料</h2>
+<div class="card"><div class="k">開店一二三網路科技股份有限公司</div><div>統編 54652437</div><div>02-2708-1567</div><div>110615 台北市信義區信義路五段7號57樓之1（台北101大樓）</div></div>
+<div class="card"><div class="k">童顏漾診所（台北）</div><div>台北市大安區忠孝東路四段53之2號4樓（電梯三樓）</div><div>02-2708-1567</div><div>統編 00673419｜機構代碼 350102J824</div><div>負責人 方鴻明</div></div>
+<div class="card"><div class="k">童顏漾診所（台中）</div><div>台中市北屯區文心路三段1035號1樓</div><div>04-2293-1567</div><div>統編 22192306｜機構代碼 中市衛診醫子第3903232000 24</div><div>負責人 鐘朝海｜稅籍扣繳單位編號 470833200</div></div>
+<p class="m">客戶付款帳戶、內部 Google 表單屬機敏資訊，未放本頁，請看本機記事本。</p>
+
+
+<h2 id="etc">其他</h2>
+<ul>
+<li>給客戶用<span class="k">黑色杯子</span>，其他是 Nico 私人杯。</li>
+<li>官網先用私人信箱加入會員，再請 Sandy 開權限；後台帳號由 Sandy 開。</li>
+<li>LINE、WeChat、WhatsApp 都要裝電腦版。</li>
+<li>職務所需工具沒拿到要 LINE 索取。</li>
+<li>信箱驗證手機：Nico 0911-937-888、Jennifer 0963-682-828。</li>
+</ul>
+</main>
+<script>{
+const sys=[["EIP｜人資：打卡、請假、文件 SOP","https://internal.novellink.com.tw/backoffice/login.php"],["office｜業務開發 CRM","https://office.admin.shop123.com.tw/backoffice/login.php"],["anzoo｜AIBoneAge 診所後台客戶資料","https://admin.anzoo.com.tw/site/login"],["廠商請款","https://acc.novellink.com/"]];
+const web=[["shop123 官網","https://shop123.com.tw"],["AIBoneAge 官網","https://www.aiboneage.com/"],["AIB 兒童版（骨齡網）","https://www.aiboneage.com.tw/"],["營養品官網","https://tall.aiboneage.com/"],["診所官網","https://www.dronline.com.tw/"],["加入 AIB 會員已取得 PPT","https://www.aiboneage.com/content/index?sn=28"],["shop123 會員登入","https://www.shop123.com.tw/member_login.php"]];
+const r=a=>a.map(([t,u])=>`<li><a href="${u}" target="_blank" rel="noopener"><span>${t}</span><span>開啟 ›</span></a></li>`).join('');
+document.getElementById('sysl').innerHTML=r(sys);document.getElementById('webl').innerHTML=r(web);
+}</script>
+</body></html>
